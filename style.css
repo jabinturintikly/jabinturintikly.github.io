@@ -5,3 +5,6 @@
 .inline-style-2{margin-top:20px}
 
 .inline-style-3{color:inherit}
+
+/* Local article preview: preserve full screenshot without cropping. */
+.article-preview{background:#fff}.article-preview img{object-fit:contain;object-position:center}.logo-slot img{min-width:0;min-height:0}
